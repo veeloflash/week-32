@@ -1,0 +1,44 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "issue": {
+    "url": "https://github.com/pgvector/pgvector/issues/761",
+    "title": "Enhancement: multicolumn vector index design",
+    "checked_at": "2026-12-08",
+    "state": "Open"
+  },
+  "seed": 761,
+  "dimensions": 8,
+  "tenants": 8,
+  "category_count": 4,
+  "results": [
+    {
+      "size": 1000,
+      "k": 10,
+      "trials": 20,
+      "filter_first_median_ms": 0.5291500710882246,
+      "filter_first_p95_ms": 0.8955999510362744,
+      "vector_first_median_ms": 3.9493999793194234,
+      "vector_first_p95_ms": 6.441800040192902,
+      "vector_first_3x_median_ms": 4.122899961657822,
+      "vector_first_3x_p95_ms": 6.647700094617903,
+      "vector_first_recall_at_k": 0.095,
+      "vector_first_3x_recall_at_k": 0.455
+    },
+    {
+      "size": 5000,
+      "k": 10,
+      "trials": 20,
+      "filter_first_median_ms": 3.2315500429831445,
+      "filter_first_p95_ms": 4.2993000242859125,
+      "vector_first_median_ms": 24.634249974042177,
+      "vector_first_p95_ms": 29.61430000141263,
+      "vector_first_3x_median_ms": 24.640450079459697,
+      "vector_first_3x_p95_ms": 29.250300023704767,
+      "vector_first_recall_at_k": 0.125,
+      "vector_first_3x_recall_at_k": 0.41
+    }
+  ]
+}
